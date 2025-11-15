@@ -1,0 +1,32 @@
+---
+title: "Modelación computacional de obras hidraúlicas de presas"
+subtitle: "Modelado de campos vectoriales de velocidad en disipadores de presas"
+author: 
+  - name: "Luis Alberto Avila Borja"
+    affiliation: "VortexLAB Laboratorio Avanzado de hidráulica computacional"
+date: today
+lang: es
+format:
+  html:
+    theme: cosmo
+    toc: true
+    toc-depth: 2
+    code-fold: true
+    css: styles.css
+---
+
+# Resumen
+
+Este sitio presenta resultados de modelado de campos vectoriales de velocidad en disipadores de presas, mostrando resultados para el caso de la presa El Molino (Camargo-Bolivia).
+
+# Motivación
+
+La ingeniería de recursos hídricos es altamente compleja y sujeta alta incertidumbre en el análisis de procesos. Los modelos matemáticos respaldan la toma de decisiones basada en evidencia en la gestión de cuencas y operación de presas, combinando datos de campo con principios de hidrología computacional e hidrogeología.
+
+{{< embed JumpPlotHelmholtzDecomp.ipynb#fig-campoVecEspec >}}
+
+# Conclusiones
+
+La modelación hidrodinámica computacional permite reducir la incertidumbre en el análisis y evaluación de obras hidraúlicas de proyectos de presas.
+
+---
